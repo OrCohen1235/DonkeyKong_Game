@@ -1,0 +1,17 @@
+Steps:
+first row: the Random number which goes to srand().
+second row: number of steps.
+
+from now on:
+first col = num iteration.
+second col : string with directions: (w,a,d,x,s) OR hit command (p) , or string combine direction + hit , or hit +direction ("pw" , "ap")
+
+Results:
+first row : number of iterations.
+from now until last row:
+first col: num iteration.
+second col: What happend:
+ [0]- Dead. 
+ [1]- Win.
+
+the last row is the final score that the player reached so far. 
