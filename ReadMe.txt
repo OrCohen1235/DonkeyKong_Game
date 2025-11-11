@@ -1,14 +1,3 @@
-Names: 
-Ori Cohen 207008590
-Amit Chen 314922865
-
-Bonus:
-Animation: I used animation for the explosion ( if barrel falls more than 8 floors in a row).
-Animation: When Mario hits (when Hammer is active) a: 'p' will throw in his direction.
-Random: I used random function to draw a number which decides where the barrel will spawn.
-Flash: Mario flashing if he dies.
-
-
 Notes:
 Jump function:
 * Mario will jump according to his current direction.
